@@ -1,0 +1,51 @@
+:root {
+  /* Brand Colors */
+  --primary-color: #2c3e50;        /* Deep navy for navbar, footer, headings */
+  --secondary-color: #e74c3c;      /* Bold red for buttons, highlights */
+  --accent-color: #3498db;         /* Bright blue for links, hover states */
+  --success-color: #27ae60;        /* Green for success badges, alerts */
+  --warning-color: #f39c12;        /* Orange for warnings */
+  --danger-color: #c0392b;         /* Dark red for errors */
+
+  /* Backgrounds */
+  --light-bg: #f9f9f9;             /* Page background */
+  --dark-bg: #1a1a1a;              /* Dark footer background */
+  --card-bg: #ffffff;              /* Product cards, forms, FAQ blocks */
+
+  /* Text Colors */
+  --text-color: #333333;           /* Default body text */
+  --text-light: #777777;           /* Secondary text */
+  --text-inverse: #ffffff;         /* Text on dark backgrounds */
+
+  /* Typography */
+  --font-family: 'Segoe UI', Arial, sans-serif;
+  --heading-font: 'Segoe UI', Arial, sans-serif;
+  --base-font-size: 16px;
+  --line-height: 1.6;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+
+  /* Borders & Radius */
+  --border-radius: 6px;
+  --border-color: #e0e0e0;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 6px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-lg: 0 6px 18px rgba(0,0,0,0.12);
+
+  /* Transitions */
+  --transition-speed: 0.3s;
+  --transition-fast: 0.15s;
+  --transition-slow: 0.5s;
+
+  /* Layout */
+  --max-width: 1200px;
+  --navbar-height: 70px;
+  --footer-height: 60px;
+}

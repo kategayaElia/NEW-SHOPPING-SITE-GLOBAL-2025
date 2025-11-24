@@ -1,0 +1,115 @@
+/* Import shared variables */
+@import url('variables.css');
+
+/* Reset & base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family, 'Segoe UI', Arial, sans-serif);
+  background: var(--light-bg, #f9f9f9);
+  color: var(--text-color, #333);
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--primary-color, #2c3e50);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo img {
+  height: 45px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: color var(--transition-speed, 0.3s);
+}
+
+.nav-links li a:hover {
+  color: var(--secondary-color, #e74c3c);
+}
+
+/* Page Heading */
+h1 {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-size: 2.5rem;
+  color: var(--primary-color, #2c3e50);
+}
+
+/* About Content */
+p {
+  max-width: 800px;
+  margin: 10px auto;
+  padding: 0 20px;
+  font-size: 1.1rem;
+  text-align: center;
+  color: var(--text-color, #444);
+}
+
+/* Footer */
+footer {
+  background: var(--dark-bg, #1a1a1a);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Responsive Navbar */
+.nav-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: var(--primary-color, #2c3e50);
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    padding: 20px;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .navbar.open .nav-links {
+    display: flex;
+  }
+
+  .nav-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #fff;
+    cursor: pointer;
+  }

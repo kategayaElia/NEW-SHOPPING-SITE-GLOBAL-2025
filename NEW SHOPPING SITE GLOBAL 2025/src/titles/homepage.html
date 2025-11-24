@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Garments | Home</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/navbar.css" />
+    <link rel="stylesheet" href="../styles/sidebar.css" />
+    <link rel="stylesheet" href="../styles/homepage.css" />
+    <link rel="stylesheet" href="../styles/footer.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <img
+            src="../../images/logos/shop-logo.png"
+            alt="Global Garments Logo"
+          />
+        </div>
+        <button type="button" class="nav-toggle" onclick="toggleSidebar()">
+          ☰
+        </button>
+        <ul class="nav-links">
+          <li><a href="homepage.html" class="active">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="SignUpSignIn.html">Sign In</a></li>
+          <li><a href="FAQs.html">FAQs</a></li>
+          <li><a href="Contacts.html">Contact</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Admin.html">Admin</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Layout -->
+    <main class="layout">
+      <!-- Sidebar -->
+      <aside id="sidebar" class="sidebar">
+        <button type="button" class="close-btn" onclick="toggleSidebar()">
+          ×
+        </button>
+
+        <!-- Searchbar -->
+        <div class="searchbar">
+          <label for="productSearch">🔍 Search Products</label>
+          <input
+            type="text"
+            id="productSearch"
+            placeholder="Type to filter..."
+          />
+        </div>
+
+        <!-- Sidebar Links -->
+        <ul class="sidebar-links">
+          <li><a href="homepage.html">🏠 Home</a></li>
+          <li class="dropdown">
+            <a href="javascript:void(0)" onclick="toggleDropdown()"
+              >👕 Categories ▾</a
+            >
+            <ul id="dropdownMenu" class="dropdown-menu">
+              <li><a href="#men">Men’s Clothes</a></li>
+              <li><a href="#women">Women’s Clothes</a></li>
+              <li><a href="#kids">Kid’s Clothes</a></li>
+            </ul>
+          </li>
+          <li><a href="cart.html">🛒 Cart</a></li>
+          <li><a href="SignUpSignIn.html">🔑 Sign In</a></li>
+          <li><a href="FAQs.html">❓ FAQs</a></li>
+          <li><a href="Contacts.html">📞 Contact</a></li>
+          <li><a href="About.html">ℹ️ About</a></li>
+          <li><a href="Admin.html">⚙️ Admin</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <section class="main-content">
+        <!-- Hero -->
+        <div class="hero">
+          <h1>Welcome to Global Garments</h1>
+          <a href="Menu.html" class="btn shop-btn">SHOP</a>
+        </div>
+
+        <!-- Section Buttons -->
+        <div class="section-buttons">
+          <h2>Available Categories</h2>
+          <a href="#men" class="btn category-btn">Men’s Clothes</a>
+          <a href="#women" class="btn category-btn">Women’s Clothes</a>
+          <a href="#kids" class="btn category-btn">Kid’s Clothes</a>
+        </div>
+
+        <!-- Men's Products -->
+        <section id="men" class="products">
+          <h2>Trending Fashions Men’s Clothes</h2>
+          <div class="product-grid">
+            <div class="product-card">
+              <img
+                src="../../images/trousers/trouser1.jpg"
+                alt="Classic Trouser"
+              />
+              <h3>Classic Trouser</h3>
+              <p>$45</p>
+              <button type="button" onclick="addToCart('Classic Trouser', 45)">
+                Add to Cart
+              </button>
+            </div>
+            <div class="product-card">
+              <img src="../../images/watches/watch1.jpg" alt="Luxury Watch" />
+              <h3>Luxury Watch</h3>
+              <p>$120</p>
+              <button type="button" onclick="addToCart('Luxury Watch', 120)">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Women's Products -->
+        <section id="women" class="products">
+          <h2>Trending Fashions Women’s Clothes</h2>
+          <div class="product-grid">
+            <div class="product-card">
+              <img
+                src="../../images/suites-for-women/suite1.jpg"
+                alt="Elegant Suit"
+              />
+              <h3>Elegant Suit</h3>
+              <p>$150</p>
+              <button type="button" onclick="addToCart('Elegant Suit', 150)">
+                Add to Cart
+              </button>
+            </div>
+            <div class="product-card">
+              <img
+                src="../../images/sun-glasses/sunglass1.jpg"
+                alt="Stylish Sunglasses"
+              />
+              <h3>Stylish Sunglasses</h3>
+              <p>$60</p>
+              <button
+                type="button"
+                onclick="addToCart('Stylish Sunglasses', 60)"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Kid's Products -->
+        <section id="kids" class="products">
+          <h2>Trending Fashions Kid’s Clothes</h2>
+          <div class="product-grid">
+            <div class="product-card">
+              <img
+                src="../../images/clothes-for-boys/boy1.jpg"
+                alt="Boy’s Shirt"
+              />
+              <h3>Boy’s Shirt</h3>
+              <p>$20</p>
+              <button type="button" onclick="addToCart('Boy’s Shirt', 20)">
+                Add to Cart
+              </button>
+            </div>
+            <div class="product-card">
+              <img
+                src="../../images/clothes-for-girls/girl1.jpg"
+                alt="Girl’s Dress"
+              />
+              <h3>Girl’s Dress</h3>
+              <p>$30</p>
+              <button type="button" onclick="addToCart('Girl’s Dress', 30)">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Global Garments | Designed with Care for Our Clients</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../scripts/cart.js"></script>
+    <script src="../scripts/searchbar.js"></script>
+    <script>
+      function toggleSidebar() {
+        document.getElementById("sidebar").classList.toggle("open");
+      }
+      function toggleDropdown() {
+        document.getElementById("dropdownMenu").classList.toggle("show");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Garments | Cart</title>
+  <link rel="stylesheet" href="../styles/global.css">
+  <link rel="stylesheet" href="../styles/navbar.css">
+  <link rel="stylesheet" href="../styles/cart.css">
+  <link rel="stylesheet" href="../styles/footer.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="../../images/logos/shop-logo.png" alt="Global Garments Logo">
+      </div>
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="Menu.html">Menu</a></li>
+        <li><a href="cart.html" class="active">Cart</a></li>
+        <li><a href="SignUpSignIn.html">Sign In</a></li>
+        <li><a href="FAQs.html">FAQs</a></li>
+        <li><a href="Contacts.html">Contact</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Cart Section -->
+  <main class="cart-container">
+    <h1>Your Shopping Cart</h1>
+    <div id="cart-items" class="cart-items">
+      <!-- Items will be dynamically injected here by cart.js -->
+    </div>
+
+    <div class="cart-summary">
+      <p id="cart-total">Total: $0</p>
+      <button type="button" class="btn btn-primary" onclick="checkout()">Checkout</button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Global Garments | Designed with Care for Our Clients</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="../scripts/cart.js"></script>
+</body>
+</html>
